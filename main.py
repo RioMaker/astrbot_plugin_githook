@@ -51,7 +51,7 @@ HELP = """githook · 自有插件更新与提交历史
 """
 
 
-@register("astrbot_plugin_githook", "Rio", "插件仓库自动发现、勾选推送与历史查询", "0.3.0")
+@register("astrbot_plugin_githook", "Rio", "插件仓库自动发现、勾选推送与历史查询", "0.3.1")
 class GithookPlugin(Star):
     def __init__(self, context: Context, config: AstrBotConfig):
         super().__init__(context)

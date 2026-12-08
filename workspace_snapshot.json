@@ -44,7 +44,7 @@
     {
       "name": "astrbot_plugin_githook",
       "display_name": "githook",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "repo": "RioMaker/astrbot_plugin_githook",
       "status": "远端监听（本机未安装）",
       "description": "自动发现插件仓库，逐个勾选推送与提交历史。",

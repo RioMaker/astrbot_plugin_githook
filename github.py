@@ -44,7 +44,7 @@ class GitHubClient:
                 headers = {
                     "Accept": "application/vnd.github+json",
                     "X-GitHub-Api-Version": "2026-03-10",
-                    "User-Agent": "AstrBot-githook/0.3.0",
+                    "User-Agent": "AstrBot-githook/0.3.1",
                 }
                 if self.token:
                     headers["Authorization"] = "Bearer " + self.token
